@@ -1,0 +1,16 @@
+ARQUIVOS DE EXEMPLO — TODOS FICTÍCIOS
+
+Use para testar a importação manual (menu Documentos → Selecionar arquivo).
+No modo local, o botão "Carregar caso fictício de demonstração" (Painel) já importa
+os seis documentos abaixo automaticamente.
+
+relatorio-professora-1bim.txt      → tipo "Relatório de professor"
+entrevista-familia.txt             → tipo "Relatório pedagógico"
+avaliacao-pedagogica-aee.txt       → tipo "Avaliação"
+relatorio-clinico-ficticio.txt     → tipo "Relatório clínico" (o sistema NÃO transforma diagnóstico em barreira)
+planejamento-curricular-4ano.txt   → tipo "Planejamento curricular"
+pei-anterior-2025.txt              → tipo "PEI anterior" (gera objetivo anterior para revisão)
+relatorio-pedagogico-ficticio.docx → exemplo em Word (o motor local lê .docx)
+
+prova-original-ficticia.txt        → cole no módulo Provas Adaptadas
+texto-de-estudo-ficticio.txt       → cole no módulo Material Acessível

@@ -1,0 +1,35 @@
+{
+  "name": "gestao-inclusao",
+  "private": true,
+  "version": "1.5.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build",
+    "preflight": "node scripts/preflight.mjs",
+    "local": "node --disable-warning=ExperimentalWarning server/servidor.mjs",
+    "build:local": "node scripts/build-local.mjs",
+    "test:unit": "node scripts/run-unit-tests.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/plugin-sql": "^2.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "@tauri-apps/plugin-dialog": "^2.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.11.4",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.0.0",
+    "typescript": "^5.0.0",
+    "vite": "^7.0.0",
+    "esbuild": "^0.25.0"
+  },
+  "description": "SGPI–PAPI — Sistema de Gestão da Inclusão"
+}

@@ -1,0 +1,40 @@
+SGPI-PAPI v1.5 - COMO INSTALAR E ABRIR (Windows)
+==========================================================
+
+INSTALAR OU ATUALIZAR
+  De dois cliques no arquivo INSTALAR_SGPI.bat. Ele instala o Node.js (se
+  preciso), copia o sistema e cria o atalho "SGPI-PAPI" na Area de Trabalho.
+  Ao atualizar, os dados (pasta "dados") sao mantidos.
+
+ABRIR
+  De dois cliques no atalho SGPI-PAPI. Mantenha a janela preta aberta
+  enquanto usar o sistema. Endereco no navegador: http://127.0.0.1:4173/
+
+PRIMEIRO ACESSO
+  Na primeira vez, o sistema pede para criar o login da ADMINISTRACAO
+  (consultoria). Guarde esse login e a senha.
+  Depois, em "Usuarios e acessos", crie os logins:
+   - Gestao da escola (direcao/coordenacao): todo o sistema, so da propria escola.
+   - Professor(a): planejamento, modulos e acompanhamento, so da propria escola.
+  Cada pessoa recebe uma senha provisoria e a troca no primeiro acesso.
+
+ESQUECEU A SENHA?
+  - Professores e gestao: a administracao redefine em "Usuarios e acessos".
+  - Administracao: na pasta do SGPI, de dois cliques em REDEFINIR_SENHA.bat,
+    digite o login e anote a senha temporaria exibida.
+
+PROTECAO DOS DADOS (dados reais de estudantes)
+  - O sistema funciona somente neste computador; nada fica na internet.
+  - Use uma conta do Windows com senha e ative a criptografia do disco
+    (BitLocker ou "Criptografia do dispositivo" nas Configuracoes do Windows).
+  - Faca copias de seguranca (Configuracoes > Copia de seguranca) e guarde-as
+    em local protegido.
+  - Com a IA da OpenAI ligada, trechos dos documentos sao enviados a OpenAI
+    para analise. Use somente com o consentimento das familias/escola.
+
+PROBLEMAS COMUNS
+  * "Node.js nao encontrado": execute de novo o INSTALAR_SGPI.bat.
+  * "A porta 4173 ja esta em uso": o SGPI ja esta aberto; use o endereco
+    http://127.0.0.1:4173/ no navegador.
+
+Seus dados ficam na pasta "dados", dentro da pasta do SGPI.
